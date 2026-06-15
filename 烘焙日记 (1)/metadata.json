@@ -1,0 +1,6 @@
+{
+  "name": "烘焙日记",
+  "description": "高颜值且治愈人心的烘焙食谱与烘焙生活分享社区应用，支持食谱、发现、发布、社区与个人中心管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

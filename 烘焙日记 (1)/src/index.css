@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Fredoka:wght@400;600;700&family=Zhi+Mang+Xing&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-strawberry-jam: #E57373;
+  --color-matcha-green: #A5D6A7;
+  --color-honey-glaze: #FFB74D;
+  --color-flour-white: #FFFFFF;
+  --color-on-surface: #2B1613;
+  --color-on-surface-variant: #49473F;
+  --color-baking-primary: #615F51;
+  --color-baking-primary-container: #FEF9E7;
+  --color-baking-secondary: #70585B;
+  --color-baking-secondary-container: #F8D8DB;
+  --color-baking-on-secondary-container: #755D5F;
+  --color-baking-tertiary: #6B5C4A;
+  --color-baking-tertiary-container: #FFF8F4;
+  --color-baking-outline: #7A776E;
+  --color-baking-outline-variant: #CAC6BC;
+  
+  --font-plus-jakarta: "Fredoka", "Comfortaa", "Plus Jakarta Sans", "Yuanti SC", "Hiragino Sans GB", sans-serif;
+  --font-vietnam: "Quicksand", "Be Vietnam Pro", "Yuanti SC", sans-serif;
+  --font-quicksand: 'Fredoka', 'Quicksand', sans-serif;
+}
+
+/* Adorable pastry patterns & cute design details */
+.bg-pastry-dots {
+  background-color: #fff9f6;
+  background-image: radial-gradient(#ffd6cc 1.2px, transparent 1.2px), radial-gradient(#ffd6cc 1.2px, #fff9f6 1.2px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.bg-pastry-swirl {
+  background: radial-gradient(circle at 10% 20%, rgba(255, 235, 235, 0.4) 0%, transparent 40%),
+              radial-gradient(circle at 90% 80%, rgba(254, 249, 231, 0.5) 0%, transparent 45%);
+}
+
+/* Super cream gloss card glassmorphism */
+.glass-cream {
+  background: rgba(255, 253, 248, 0.85);
+  backdrop-filter: blur(10px) saturate(110%);
+  -webkit-backdrop-filter: blur(10px) saturate(110%);
+}
+
+.glass-strawberry {
+  background: rgba(255, 242, 244, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Adorable baking 3D puffy bubble shadows */
+.shadow-bubble-sm {
+  box-shadow: 0 4px 12px rgba(139, 110, 102, 0.06), 0 2px 4px rgba(139, 110, 102, 0.04);
+}
+
+.shadow-bubble-md {
+  box-shadow: 0 8px 18px rgba(117, 85, 80, 0.08), 0 4px 6px rgba(117, 85, 80, 0.05);
+}
+
+.shadow-bubble-lg {
+  box-shadow: 0 16px 36px rgba(92, 66, 63, 0.12), 0 6px 12px rgba(92, 66, 63, 0.06);
+}
+
+/* Interactive click-shaking/scaling and floating micro-animations */
+@keyframes cute-jitter {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-3px) rotate(1deg); }
+}
+
+@keyframes float-pattern {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(3deg); }
+}
+
+.animate-cute-jitter {
+  animation: cute-jitter 3s ease-in-out infinite;
+}
+
+.animate-float-pattern {
+  animation: float-pattern 6s ease-in-out infinite;
+}
+
+/* Custom extra utilities or scrollbar hides if needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.organic-shape-1 {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.organic-shape-2 {
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+
